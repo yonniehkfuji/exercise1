@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Shooter | Basic</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header><h1>SPACE SHOOTER</h1><p class="subtitle">Basic Edition</p></header>
+    <div class="toolbar"><span id="status" aria-live="polite">Ready to launch</span><button id="startButton" type="button">Start Game</button></div>
+    <div class="canvas-wrap"><canvas id="game" width="960" height="540" aria-label="Space Shooter game area"></canvas><div id="overlay" class="overlay"><strong id="overlayTitle">READY, PILOT?</strong><span id="overlayText">Dodge the descending ships and shoot them down!</span></div></div>
+    <footer><p><kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd> to move &nbsp; • &nbsp; <kbd>Space</kbd> to fire</p><p>Enemies drift down from above. Hit them with your lasers!</p></footer>
+  </main>
+</body>
+</html>
